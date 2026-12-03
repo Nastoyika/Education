@@ -19,7 +19,7 @@
 
 Основное внимание уделено пониманию математических принципов обучения сети.
 
-**Файл:** `Homework_1.ipynb`
+**Файл:** `Podogova__Homework_1.ipynb`
 
 ## Homework 2 — ResNet-50 и Transfer Learning
 
