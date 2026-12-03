@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Visual Studio / C++ / CUDA
+.vs/
+Debug/
+Release/
+x64/
+x86/
+ipch/
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.pch
+*.tlog
+*.lastbuildstate
+*.VC.db
+*.VC.opendb
+*.sdf
+*.suo
+*.user
+*.cubin
+*.fatbin
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*.swp
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives and temporary exports
+*.zip
+*.7z
+*.rar
+
+# Do not publish the thesis PDF from repository root
+/*.pdf
